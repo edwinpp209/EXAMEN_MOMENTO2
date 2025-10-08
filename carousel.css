@@ -1,0 +1,143 @@
+/* =======================================================
+   GLOBAL STYLES
+   ======================================================= */
+
+body {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  color: #C5C6C7; /* gris claro */
+  background-color: #1F2833; /* fondo oscuro */
+  font-family: 'Poppins', sans-serif;
+  background:linear-gradient(135deg, #0B0C10, #1F2833, #45A29E); /* degradado de fondo */
+}
+
+
+.navbar-brand {
+  font-family: 'orbitron', sans-serif;
+  color: blue;
+}
+/* =======================================================
+   TIPOGRAFÍA Y COLORES BASE
+   ======================================================= */
+
+h1, h2, h3, .featurette-heading {
+  font-family: 'Orbitron', sans-serif;
+  color:rgb(7, 7, 240); /* turquesa brillante */
+  letter-spacing: -0.02em;
+}
+
+p, .lead, .text-muted { 
+  font-family: 'Poppins', sans-serif;
+  color: #C5C6C7;
+  line-height: 1.6;
+}
+
+/* Texto atenuado */
+.text-muted {
+  color: #636CCB !important;
+}
+
+/* =======================================================
+   CAROUSEL
+   ======================================================= */
+
+.carousel {
+  margin-bottom: 4rem;
+}
+
+.carousel-caption {
+  bottom: 3rem;
+  z-index: 10;
+}
+
+.carousel-item {
+  height: 32rem;
+}
+
+/* =======================================================
+   FEATURETTES
+   ======================================================= */
+
+.featurette-divider {
+  margin: 5rem 0;
+}
+
+/* Título principal del featurette */
+.featurette-heading {
+  font-size: 3.5rem;
+  font-weight: 600;
+  color: #6E8CFB;
+  text-transform: none;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease forwards;
+
+}
+
+/* Subtítulo o texto descriptivo */
+.featurette .lead,
+.featurette p {
+  font-size: 1.25rem;
+  margin-top: 1rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1.3s ease forwards;
+  animation-delay: 0.2s;
+}
+
+/* =======================================================
+   MARKETING SECTION (las tres columnas)
+   ======================================================= */
+
+.marketing .col-lg-4 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #66FCF1;
+}
+
+.marketing .col-lg-4 p {
+  margin-right: .75rem;
+  margin-left: .75rem;
+  color: #C5C6C7;
+}
+
+.btn-outline-success{
+  color: #2b00ff;
+  border-color: #0015ff;
+}
+.form-control {
+  border: 1px solid #184c9a;
+  color: #2200ff;
+}
+/* =======================================================
+   ANIMACIONES
+   ======================================================= */
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =======================================================
+   RESPONSIVE DESIGN
+   ======================================================= */
+
+@media (min-width: 40em) {
+  .carousel-caption p {
+    margin-bottom: 1.25rem;
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+
+  .featurette-heading {
+    font-size: 3.8rem;
+  }
+}
+
+@media (min-width: 62em) {
+  .featurette-heading {
+    margin-top: 7rem;
+  }
+}
